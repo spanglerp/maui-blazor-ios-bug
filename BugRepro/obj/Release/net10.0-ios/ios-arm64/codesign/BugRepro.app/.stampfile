@@ -1,0 +1,1 @@
+-v --force --timestamp=none --sign C0731170A9569AC19AADA8C43712DC2C354580D0 --entitlements /Users/pascal.spangler/Desktop/Projects/blazor-ios-bug-repro/BugRepro/obj/Release/net10.0-ios/ios-arm64/Entitlements.xcent /Users/pascal.spangler/Desktop/Projects/blazor-ios-bug-repro/BugRepro/bin/Release/net10.0-ios/ios-arm64/BugRepro.app

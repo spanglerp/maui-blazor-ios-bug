@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <_CodesignBundle Include="BugRepro.app">
+      <EnableCodeSigning>true</EnableCodeSigning>
+      <CodesignSigningKey>C0731170A9569AC19AADA8C43712DC2C354580D0</CodesignSigningKey>
+      <CodesignEntitlements>/Users/pascal.spangler/Desktop/Projects/blazor-ios-bug-repro/BugRepro/obj/Release/net10.0-ios/ios-arm64/Entitlements.xcent</CodesignEntitlements>
+      <CodesignUseSecureTimestamp></CodesignUseSecureTimestamp>
+      <CodesignAllocate>/Applications/Xcode 26.1.1.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/codesign_allocate</CodesignAllocate>
+      <CodesignExtraArgs></CodesignExtraArgs>
+      <CodesignResourceRules></CodesignResourceRules>
+      <CodesignDisableTimestamp>false</CodesignDisableTimestamp>
+      <CodesignKeychain></CodesignKeychain>
+      <CodesignUseHardenedRuntime></CodesignUseHardenedRuntime>
+      <SourceProjectPath>/Users/pascal.spangler/Desktop/Projects/blazor-ios-bug-repro/BugRepro</SourceProjectPath>
+    </_CodesignBundle>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,555 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/BugRepro.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/BugRepro.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/BugRepro.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/BugRepro.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/BugRepro.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/BugRepro.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/BugRepro.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/BugRepro.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/Microsoft.Maui.Controls.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Maui.Controls.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Maui.Controls.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Maui.Controls.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Maui.Controls.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Maui.Controls.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Maui.Controls.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Maui.Controls.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/Microsoft.Maui.Controls.Xaml.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Maui.Controls.Xaml.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Maui.Controls.Xaml.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Maui.Controls.Xaml.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Maui.Controls.Xaml.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Maui.Controls.Xaml.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Maui.Controls.Xaml.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Maui.Controls.Xaml.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/Microsoft.Maui.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Maui.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Maui.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Maui.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Maui.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Maui.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Maui.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Maui.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/Microsoft.AspNetCore.Components.WebView.Maui.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.AspNetCore.Components.WebView.Maui.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.AspNetCore.Components.WebView.Maui.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.AspNetCore.Components.WebView.Maui.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.AspNetCore.Components.WebView.Maui.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.AspNetCore.Components.WebView.Maui.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.AspNetCore.Components.WebView.Maui.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.AspNetCore.Components.WebView.Maui.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/Microsoft.iOS.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.iOS.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.iOS.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.iOS.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.iOS.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.iOS.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.iOS.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.iOS.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/Microsoft.AspNetCore.Components.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.AspNetCore.Components.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.AspNetCore.Components.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.AspNetCore.Components.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.AspNetCore.Components.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.AspNetCore.Components.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.AspNetCore.Components.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.AspNetCore.Components.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/Microsoft.Extensions.DependencyInjection.Abstractions.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.DependencyInjection.Abstractions.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.DependencyInjection.Abstractions.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.DependencyInjection.Abstractions.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.DependencyInjection.Abstractions.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.DependencyInjection.Abstractions.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.DependencyInjection.Abstractions.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.DependencyInjection.Abstractions.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/Microsoft.AspNetCore.Components.Web.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.AspNetCore.Components.Web.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.AspNetCore.Components.Web.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.AspNetCore.Components.Web.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.AspNetCore.Components.Web.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.AspNetCore.Components.Web.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.AspNetCore.Components.Web.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.AspNetCore.Components.Web.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/System.Linq.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Linq.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug direct-pinvoke llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Linq.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Linq.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Linq.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Linq.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Linq.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Linq.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/Microsoft.Maui.Graphics.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Maui.Graphics.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Maui.Graphics.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Maui.Graphics.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Maui.Graphics.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Maui.Graphics.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Maui.Graphics.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Maui.Graphics.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/System.Private.CoreLib.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Private.CoreLib.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug direct-pinvoke llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Private.CoreLib.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Private.CoreLib.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Private.CoreLib.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Private.CoreLib.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Private.CoreLib.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Private.CoreLib.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/System.Private.Uri.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Private.Uri.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug direct-pinvoke llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Private.Uri.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Private.Uri.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Private.Uri.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Private.Uri.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Private.Uri.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Private.Uri.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/System.Collections.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Collections.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug direct-pinvoke llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Collections.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Collections.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Collections.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Collections.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Collections.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Collections.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/System.Collections.Concurrent.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Collections.Concurrent.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug direct-pinvoke llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Collections.Concurrent.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Collections.Concurrent.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Collections.Concurrent.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Collections.Concurrent.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Collections.Concurrent.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Collections.Concurrent.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/Microsoft.Maui.Essentials.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Maui.Essentials.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Maui.Essentials.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Maui.Essentials.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Maui.Essentials.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Maui.Essentials.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Maui.Essentials.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Maui.Essentials.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/Microsoft.Extensions.Logging.Abstractions.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Logging.Abstractions.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Logging.Abstractions.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Logging.Abstractions.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Logging.Abstractions.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Logging.Abstractions.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Logging.Abstractions.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Logging.Abstractions.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/System.ObjectModel.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.ObjectModel.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug direct-pinvoke llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.ObjectModel.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.ObjectModel.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.ObjectModel.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.ObjectModel.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.ObjectModel.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.ObjectModel.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/System.ComponentModel.TypeConverter.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.ComponentModel.TypeConverter.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug direct-pinvoke llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.ComponentModel.TypeConverter.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.ComponentModel.TypeConverter.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.ComponentModel.TypeConverter.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.ComponentModel.TypeConverter.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.ComponentModel.TypeConverter.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.ComponentModel.TypeConverter.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/System.ComponentModel.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.ComponentModel.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug direct-pinvoke llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.ComponentModel.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.ComponentModel.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.ComponentModel.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.ComponentModel.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.ComponentModel.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.ComponentModel.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/System.Memory.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Memory.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug direct-pinvoke llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Memory.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Memory.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Memory.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Memory.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Memory.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Memory.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/System.Text.Json.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Text.Json.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug direct-pinvoke llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Text.Json.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Text.Json.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Text.Json.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Text.Json.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Text.Json.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Text.Json.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/System.Net.Http.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Net.Http.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug direct-pinvoke llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Net.Http.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Net.Http.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Net.Http.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Net.Http.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Net.Http.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Net.Http.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/System.Text.RegularExpressions.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Text.RegularExpressions.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug direct-pinvoke llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Text.RegularExpressions.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Text.RegularExpressions.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Text.RegularExpressions.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Text.RegularExpressions.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Text.RegularExpressions.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Text.RegularExpressions.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/System.Net.Primitives.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Net.Primitives.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug direct-pinvoke llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Net.Primitives.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Net.Primitives.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Net.Primitives.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Net.Primitives.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Net.Primitives.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Net.Primitives.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/System.Drawing.Primitives.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Drawing.Primitives.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug direct-pinvoke llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Drawing.Primitives.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Drawing.Primitives.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Drawing.Primitives.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Drawing.Primitives.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Drawing.Primitives.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Drawing.Primitives.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/System.Diagnostics.DiagnosticSource.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Diagnostics.DiagnosticSource.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug direct-pinvoke llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Diagnostics.DiagnosticSource.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Diagnostics.DiagnosticSource.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Diagnostics.DiagnosticSource.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Diagnostics.DiagnosticSource.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Diagnostics.DiagnosticSource.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Diagnostics.DiagnosticSource.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/System.ComponentModel.Primitives.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.ComponentModel.Primitives.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug direct-pinvoke llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.ComponentModel.Primitives.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.ComponentModel.Primitives.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.ComponentModel.Primitives.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.ComponentModel.Primitives.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.ComponentModel.Primitives.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.ComponentModel.Primitives.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/System.Diagnostics.TraceSource.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Diagnostics.TraceSource.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug direct-pinvoke llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Diagnostics.TraceSource.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Diagnostics.TraceSource.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Diagnostics.TraceSource.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Diagnostics.TraceSource.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Diagnostics.TraceSource.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Diagnostics.TraceSource.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/System.Security.Cryptography.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Security.Cryptography.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug direct-pinvoke llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Security.Cryptography.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Security.Cryptography.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Security.Cryptography.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Security.Cryptography.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Security.Cryptography.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Security.Cryptography.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/Microsoft.Extensions.Configuration.Abstractions.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Configuration.Abstractions.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Configuration.Abstractions.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Configuration.Abstractions.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Configuration.Abstractions.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Configuration.Abstractions.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Configuration.Abstractions.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Configuration.Abstractions.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/Microsoft.Extensions.Hosting.Abstractions.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Hosting.Abstractions.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Hosting.Abstractions.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Hosting.Abstractions.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Hosting.Abstractions.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Hosting.Abstractions.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Hosting.Abstractions.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Hosting.Abstractions.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/Microsoft.Extensions.Diagnostics.Abstractions.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Diagnostics.Abstractions.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Diagnostics.Abstractions.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Diagnostics.Abstractions.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Diagnostics.Abstractions.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Diagnostics.Abstractions.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Diagnostics.Abstractions.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Diagnostics.Abstractions.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/Microsoft.Extensions.Configuration.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Configuration.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Configuration.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Configuration.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Configuration.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Configuration.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Configuration.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Configuration.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/Microsoft.Extensions.FileProviders.Abstractions.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.FileProviders.Abstractions.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.FileProviders.Abstractions.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.FileProviders.Abstractions.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.FileProviders.Abstractions.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.FileProviders.Abstractions.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.FileProviders.Abstractions.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.FileProviders.Abstractions.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/Microsoft.Extensions.DependencyInjection.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.DependencyInjection.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.DependencyInjection.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.DependencyInjection.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.DependencyInjection.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.DependencyInjection.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.DependencyInjection.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.DependencyInjection.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/Microsoft.Extensions.Logging.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Logging.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Logging.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Logging.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Logging.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Logging.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Logging.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Logging.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/System.Text.Encodings.Web.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Text.Encodings.Web.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug direct-pinvoke llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Text.Encodings.Web.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Text.Encodings.Web.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Text.Encodings.Web.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Text.Encodings.Web.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Text.Encodings.Web.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Text.Encodings.Web.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/Microsoft.AspNetCore.Components.WebView.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.AspNetCore.Components.WebView.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.AspNetCore.Components.WebView.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.AspNetCore.Components.WebView.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.AspNetCore.Components.WebView.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.AspNetCore.Components.WebView.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.AspNetCore.Components.WebView.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.AspNetCore.Components.WebView.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/Microsoft.JSInterop.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.JSInterop.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.JSInterop.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.JSInterop.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.JSInterop.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.JSInterop.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.JSInterop.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.JSInterop.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/Microsoft.Extensions.Primitives.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Primitives.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Primitives.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Primitives.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Primitives.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Primitives.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Primitives.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Primitives.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/System.Collections.NonGeneric.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Collections.NonGeneric.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug direct-pinvoke llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Collections.NonGeneric.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Collections.NonGeneric.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Collections.NonGeneric.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Collections.NonGeneric.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Collections.NonGeneric.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Collections.NonGeneric.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/System.Net.Requests.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Net.Requests.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug direct-pinvoke llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Net.Requests.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Net.Requests.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Net.Requests.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Net.Requests.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Net.Requests.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Net.Requests.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/Microsoft.Extensions.Options.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Options.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Options.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Options.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Options.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Options.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Options.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.Options.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/System.Collections.Immutable.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Collections.Immutable.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug direct-pinvoke llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Collections.Immutable.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Collections.Immutable.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Collections.Immutable.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Collections.Immutable.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Collections.Immutable.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Collections.Immutable.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/System.Console.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Console.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug direct-pinvoke llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Console.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Console.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Console.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Console.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Console.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Console.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/System.Collections.Specialized.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Collections.Specialized.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug direct-pinvoke llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Collections.Specialized.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Collections.Specialized.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Collections.Specialized.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Collections.Specialized.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Collections.Specialized.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Collections.Specialized.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/System.Private.Xml.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Private.Xml.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug direct-pinvoke llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Private.Xml.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Private.Xml.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Private.Xml.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Private.Xml.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Private.Xml.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Private.Xml.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/System.IO.Pipelines.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.IO.Pipelines.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug direct-pinvoke llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.IO.Pipelines.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.IO.Pipelines.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.IO.Pipelines.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.IO.Pipelines.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.IO.Pipelines.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.IO.Pipelines.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/Microsoft.Extensions.FileSystemGlobbing.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.FileSystemGlobbing.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.FileSystemGlobbing.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.FileSystemGlobbing.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.FileSystemGlobbing.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.FileSystemGlobbing.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.FileSystemGlobbing.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.FileSystemGlobbing.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/Microsoft.Extensions.FileProviders.Composite.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.FileProviders.Composite.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.FileProviders.Composite.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.FileProviders.Composite.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.FileProviders.Composite.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.FileProviders.Composite.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.FileProviders.Composite.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.FileProviders.Composite.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/Microsoft.Extensions.FileProviders.Physical.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.FileProviders.Physical.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.FileProviders.Physical.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.FileProviders.Physical.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.FileProviders.Physical.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.FileProviders.Physical.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.FileProviders.Physical.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/Microsoft.Extensions.FileProviders.Physical.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/System.IO.FileSystem.Watcher.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.IO.FileSystem.Watcher.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug direct-pinvoke llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.IO.FileSystem.Watcher.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.IO.FileSystem.Watcher.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.IO.FileSystem.Watcher.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.IO.FileSystem.Watcher.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.IO.FileSystem.Watcher.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.IO.FileSystem.Watcher.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/System.Drawing.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Drawing.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug direct-pinvoke llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Drawing.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Drawing.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Drawing.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Drawing.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Drawing.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.Drawing.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+    <_AssembliesToAOT Include="obj/Release/net10.0-ios/ios-arm64/linked/System.dll">
+      <Arguments>--aot=mtriple=arm64-ios data-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.aotdata static asmonly direct-icalls full readonly-value=ObjCRuntime.Runtime.Arch=i4/0 nodebug dwarfdebug direct-pinvoke llvm-path=/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net10.0_26.1/26.1.10494//LLVM/bin/ outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.dll.s llvm-outfile=obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.dll.llvm.o</Arguments>
+      <ProcessArguments>--debug --llvm -O=gsharedvt</ProcessArguments>
+      <Abi>ARM64+LLVM</Abi>
+      <Arch>arm64</Arch>
+      <AOTData>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.aotdata</AOTData>
+      <AOTAssembly>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.dll.s</AOTAssembly>
+      <LLVMFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.dll.llvm.o</LLVMFile>
+      <ObjectFile>obj/Release/net10.0-ios/ios-arm64/nativelibraries/aot-output/arm64/System.dll.o</ObjectFile>
+    </_AssembliesToAOT>
+  </ItemGroup>
+</Project>

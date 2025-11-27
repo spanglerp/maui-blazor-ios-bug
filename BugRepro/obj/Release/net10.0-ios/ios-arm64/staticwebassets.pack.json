@@ -1,0 +1,53 @@
+{
+  "Files": [
+    {
+      "Id": "/Users/pascal.spangler/.nuget/packages/microsoft.aspnetcore.components.webview/10.0.0/staticwebassets/blazor.modules.json",
+      "PackagePath": "staticwebassets/_framework/blazor.modules.json"
+    },
+    {
+      "Id": "/Users/pascal.spangler/.nuget/packages/microsoft.aspnetcore.components.webview/10.0.0/staticwebassets/blazor.webview.js",
+      "PackagePath": "staticwebassets/_framework/blazor.webview.js"
+    },
+    {
+      "Id": "/Users/pascal.spangler/Desktop/Projects/blazor-ios-bug-repro/BugRepro/obj/Release/net10.0-ios/ios-arm64/scopedcss/bundle/BugRepro.styles.css",
+      "PackagePath": "staticwebassets/BugRepro.styles.css"
+    },
+    {
+      "Id": "/Users/pascal.spangler/Desktop/Projects/blazor-ios-bug-repro/BugRepro/wwwroot/app.css",
+      "PackagePath": "staticwebassets/app.css"
+    },
+    {
+      "Id": "/Users/pascal.spangler/Desktop/Projects/blazor-ios-bug-repro/BugRepro/wwwroot/index.html",
+      "PackagePath": "staticwebassets/index.html"
+    },
+    {
+      "Id": "/Users/pascal.spangler/Desktop/Projects/blazor-ios-bug-repro/BugRepro/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.min.css"
+    },
+    {
+      "Id": "/Users/pascal.spangler/Desktop/Projects/blazor-ios-bug-repro/BugRepro/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.min.css.map"
+    },
+    {
+      "Id": "obj/Release/net10.0-ios/ios-arm64/staticwebassets/msbuild.BugRepro.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj/Release/net10.0-ios/ios-arm64/staticwebassets/msbuild.BugRepro.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Release/net10.0-ios/ios-arm64/staticwebassets/msbuild.build.BugRepro.props",
+      "PackagePath": "build\\BugRepro.props"
+    },
+    {
+      "Id": "obj/Release/net10.0-ios/ios-arm64/staticwebassets/msbuild.buildMultiTargeting.BugRepro.props",
+      "PackagePath": "buildMultiTargeting\\BugRepro.props"
+    },
+    {
+      "Id": "obj/Release/net10.0-ios/ios-arm64/staticwebassets/msbuild.buildTransitive.BugRepro.props",
+      "PackagePath": "buildTransitive\\BugRepro.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
